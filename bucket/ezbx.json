@@ -29,7 +29,7 @@
         }
     },
     "notes": [
-        "Requires Docker Desktop (Engine 28+) and a local OpenAI-compatible inference engine (such as Strata, LM Studio, Ollama or llama.cpp).",
+        "Requires Docker Desktop (Engine 28+) and a local model server with an OpenAI- or Anthropic-compatible API.",
         "Run 'ezbx init' to set up your first sandboxed box."
     ]
 }
