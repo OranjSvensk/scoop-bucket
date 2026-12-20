@@ -1,16 +1,16 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Boxed-up local AI agents — run coding and assistant harnesses in an isolated Docker sandbox while your model runs locally.",
     "homepage": "https://github.com/OranjSvensk/ezbx",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OranjSvensk/ezbx/releases/download/v1.0.0/ezbx-v1.0.0-windows-amd64.zip",
-            "hash": "dab95265864d43e2ac234c26681e36b347c05568c678e6ce4591d420f7c2f7c9"
+            "url": "https://github.com/OranjSvensk/ezbx/releases/download/v1.0.1/ezbx-v1.0.1-windows-amd64.zip",
+            "hash": "8cad9223102456e52204ec7bc4e311dc94c38571bf7a2d9e2650e8d8cda5df3f"
         },
         "arm64": {
-            "url": "https://github.com/OranjSvensk/ezbx/releases/download/v1.0.0/ezbx-v1.0.0-windows-arm64.zip",
-            "hash": "ea06c32e20abcaba89da675074a97aa51089198074a9a3f7ba46c3940bfe9dfd"
+            "url": "https://github.com/OranjSvensk/ezbx/releases/download/v1.0.1/ezbx-v1.0.1-windows-arm64.zip",
+            "hash": "8e47269c4c96ad428be6ff4439e7a35d78b39fc624b79e29065b5a90959b8e5c"
         }
     },
     "bin": "ezbx.exe",
