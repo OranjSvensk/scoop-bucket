@@ -2,7 +2,7 @@
     "version": "2.1.0",
     "description": "Boxed-up local AI agents — run coding and assistant harnesses in an isolated Docker sandbox while your model runs locally.",
     "homepage": "https://github.com/OranjSvensk/ezbx",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": "https://github.com/OranjSvensk/ezbx/releases/download/v2.1.0/ezbx-v2.1.0-windows-amd64.zip",
@@ -29,7 +29,7 @@
         }
     },
     "notes": [
-        "Requires Docker Desktop (Engine 28+) and a local model server with an OpenAI- or Anthropic-compatible API.",
+        "Requires Docker Desktop (Engine 28+). Local-model harnesses need an OpenAI- or Anthropic-compatible server; supported account-login harnesses can use your own account instead.",
         "Run 'ezbx init' to set up your first sandboxed box."
     ]
 }
